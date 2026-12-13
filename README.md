@@ -46,7 +46,6 @@ This project uses IBM SPSS Modeler to analyse these factors and develop predicti
 
 The project follows a complete data-mining workflow, starting with dataset preparation and field selection, followed by feature engineering, model development, comparison and final output export.
 
-```
 
 
 ## 🎯 Problem Statement
