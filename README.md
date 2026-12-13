@@ -142,6 +142,7 @@ flowchart LR
 
 
 ---
+<a id="dataset-architecture"></a>
 ## 📂 Dataset Architecture
 - **Source Files:** `F1_Data_19000_Mixed.csv` (`19,000` rows) & `F1_Data_11000_Mixed.csv` (`11,000` rows), merged via `Append` into `30,000` total records
 - **Simulation Note:** Custom-built synthetic dataset designed specifically to replicate multi-variable Formula 1 race strategy, telemetry, and finishing dynamics without exposing proprietary team telemetry records.
