@@ -204,11 +204,8 @@ Season                    ███████████░░░░░░░
 Avg_Pit_Stop_Duration_Sec █████████░░░░░░░░░░░░░░░░░░░░░░░░░   ~6.1%  (Pit Crew Execution Efficiency)
 Grid_Position             ████████░░░░░░░░░░░░░░░░░░░░░░░░░░   ~5.3%  (Starting Track Position Advantage)
 Track_Temp_C              ███████░░░░░░░░░░░░░░░░░░░░░░░░░░░   ~5.0%  (Surface Grip & Thermal Degradation)
-
-
 ```
 
----
 
 ## 🔍 Core Findings
 
