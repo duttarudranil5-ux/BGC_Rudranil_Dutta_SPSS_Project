@@ -196,3 +196,16 @@ flowchart LR
 
 ---
 
+## 🏎️ Top Race Outcome Predictors
+
+### 🏆 C5.0 Feature Importance Ranking
+```text
+Driver                    ██████████████████████████████████  ~23.8%  (Primary Race Outcome Driver)
+Grand_Prix                ███████████████████████████░░░░░░░  ~19.1%  (Circuit-Specific Performance Impact)
+Season                    ███████████░░░░░░░░░░░░░░░░░░░░░░░   ~7.8%  (Era & Regulation Competitiveness)
+Avg_Pit_Stop_Duration_Sec █████████░░░░░░░░░░░░░░░░░░░░░░░░░   ~6.1%  (Pit Crew Execution Efficiency)
+Grid_Position             ████████░░░░░░░░░░░░░░░░░░░░░░░░░░   ~5.3%  (Starting Track Position Advantage)
+Track_Temp_C              ███████░░░░░░░░░░░░░░░░░░░░░░░░░░░   ~5.0%  (Surface Grip & Thermal Degradation)
+
+---
+
