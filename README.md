@@ -14,9 +14,12 @@
 
 [📌 Overview](#-overview) •
 [🎯 Problem Statement](#-problem-statement) •
+[🗺️ Pipeline Architecture](#-end-to-end-pipeline-architecture) •
+[📂 Dataset Architecture](#-dataset-architecture) •
+[🖥️ SPSS Streams](#-ibm-spss-modeler-streams) •
 [🛠️ Workflow Summary](#-step-by-step-workflow-summary) •
-[🏎️ Results](#-top-predictors--importance) •
-[📁 Project Structure](#-repository-structure) •
+[🏎️ Top Predictors & Performance](#-top-predictors--importance) •
+[📁 Structure](#-repository-structure) •
 [👤 Author](#-about-the-author)
 
 </div>
