@@ -253,15 +253,4 @@ Track_Temp_C              ███████░░░░░░░░░░░
 └── README.md
 
 ---
-
----
-
-<div align="center">
-
-## 👤 About the Author
-
-**Name:** Rudranil Dutta<br/>
-**Program:** BBA (General)<br/>
-**Institution:** Bhawanipur Global Campus
-
-</div>
+```
