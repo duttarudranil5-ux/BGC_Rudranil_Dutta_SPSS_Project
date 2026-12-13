@@ -233,3 +233,35 @@ Track_Temp_C              ███████░░░░░░░░░░░
 
 ---
 
+## 📁 Repository Structure
+
+```text
+├── asset/
+│   ├── png 1.png
+│   ├── png 2.png
+│   └── temp.txt
+├── dataset/
+│   ├── F1_Data_11000_Mixed_9566_Unknown.csv
+│   ├── F1_Data_19000_Mixed_9566_Unknown.csv
+│   └── temp.txt
+├── output/
+│   ├── F1_excel_output.xlsx
+│   └── F1_outout..txt
+├── F1_Problem_Statement.pdf
+├── F1_Stream.str
+├── F1_process documentation.pdf
+└── README.md
+
+---
+
+---
+
+<div align="center">
+
+## 👤 About the Author
+
+**Name:** Rudranil Dutta<br/>
+**Program:** BBA (General)<br/>
+**Institution:** Bhawanipur Global Campus
+
+</div>
