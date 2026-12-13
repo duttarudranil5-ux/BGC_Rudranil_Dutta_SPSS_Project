@@ -70,24 +70,57 @@ Objectives:
 - Compare model performance using the Analysis node.
 - Export selected project results to Excel.
 
-## 🛠️ Project Workflow
+## 🗺️ End-to-End Pipeline Architecture
 
-The project was developed using the following sequence:
+The following diagram illustrates the complete workflow developed in IBM SPSS Modeler, from dataset preparation to predictive modelling, model evaluation and Excel export.
 
-1. Dataset Import
-2. Append Node
-3. Select Node
-4. Type Node
-5. Statistics and Data Exploration
-6. Feature Engineering using Derive Nodes
-7. Partition Node
-8. CHAID Model
-9. C5.0 Model
-10. Neural Network Model
-11. Analysis Node
-12. Filter Node
-13. Excel Export
+```mermaid
+flowchart LR
+    A[("📂 F1 Dataset 11000<br/>CSV File")] --> C["Append Node"]
+    B[("📂 F1 Dataset 19000<br/>CSV File")] --> C
 
+    C --> D["Select Node<br/>Data_Known = Yes"]
+    D --> E["Type Node<br/>Field Roles & Measurement"]
+    E --> F["Statistics Node<br/>Data Exploration"]
+
+    E --> G["Feature Engineering<br/>Derive Nodes"]
+    G --> G1["Grid Group"]
+    G1 --> G2["Qualifying Group"]
+    G2 --> G3["Pit Strategy"]
+    G3 --> G4["Lap Pace Group"]
+    G4 --> G5["Speed Category"]
+    G5 --> G6["Weather Condition"]
+
+    G6 --> H["Partition Node<br/>70% Training | 30% Testing"]
+
+    H --> I["CHAID Model"]
+    H --> J["C5.0 Model"]
+    H --> K["Neural Network Model"]
+
+    I --> L(["CHAID Nugget"])
+    J --> M(["C5.0 Nugget"])
+    K --> N(["Neural Network Nugget"])
+
+    L --> O["Analysis Node"]
+    M --> O
+    N --> O
+
+    O --> P["Model Accuracy<br/>& Comparison"]
+
+    G6 --> Q["Filter Node<br/>Select Required Columns"]
+    Q --> R[("📊 Excel Export<br/>Final Output")]
+
+    classDef source fill:#0B192C,stroke:#1E88E5,color:#fff
+    classDef process fill:#E8E2FF,stroke:#9C6AC0,color:#222
+    classDef model fill:#DCEBFF,stroke:#4682B4,color:#222
+    classDef nugget fill:#F5B041,stroke:#9C640C,color:#222
+    classDef result fill:#1B5E20,stroke:#66BB6A,color:#fff
+
+    class A,B,R source
+    class C,D,E,F,G,G1,G2,G3,G4,G5,G6,H,Q process
+    class I,J,K model
+    class L,M,N nugget
+    class O,P result
 ## 🧹 Data Preparation
 
 Two simulated Formula 1 datasets were imported and combined using the Append node.
