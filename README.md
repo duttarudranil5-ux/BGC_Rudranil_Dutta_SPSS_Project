@@ -77,6 +77,8 @@ Objectives:
 
  designed for academic practice and predictive modelling, not an official historical Formula 1 results database.
 
+ ---
+
 ## 🗺️ End-to-End Pipeline Architecture
 
 ```mermaid
