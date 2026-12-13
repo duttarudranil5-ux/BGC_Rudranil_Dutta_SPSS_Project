@@ -126,3 +126,19 @@ flowchart LR
     style I3 fill:#F5B041,stroke:#9C640C,color:#000000
     style J fill:#1B5E20,stroke:#66BB6A,color:#FFFFFF
     style L fill:#0B192C,stroke:#1E88E5,color:#FFFFFF
+```
+
+
+---
+## 📂 Dataset Architecture
+- **Source Files:** `F1_Data_19000_Mixed.csv` (`19,000` rows) & `F1_Data_11000_Mixed.csv` (`11,000` rows), merged via `Append` into `30,000` total records
+- **Simulation Note:** Custom-built synthetic dataset designed specifically to replicate multi-variable Formula 1 race strategy, telemetry, and finishing dynamics without exposing proprietary team telemetry records.
+
+| Domain | Variables | Preprocessing & SPSS Role |
+| :--- | :--- | :--- |
+| **Record Audit & Leakage Control** | `Race_ID`, `Data_Known`, `Laps_Completed`, `Points`, `Finish_Position`, `Finish_Status` | Excluded (`None`) in `Type` Node post-filter (`Data_Known = Yes`) to prevent data leakage |
+| **Race Context & Constructor** | `Season`, `Round`, `Grand_Prix`, `Circuit`, `Country`, `Driver`, `Team`, `Engine` | Classification `Input` (`Nominal` / `Continuous`) |
+| **Qualifying & Grid Setup** | `Grid_Position`, `Qualifying_Position`, `Starting_Tyre`, `Grid_Group`, `Qualifying_Group` | `Grid_Group` (`Front Grid` / `Midfield` / `Back Grid`) & `Qualifying_Group` (`Top Qualifier` / `Other Qualifier`) derived; all set as `Input` |
+| **Telemetry, Pace & Strategy** | `Pit_Stop_Count`, `Avg_Pit_Stop_Duration_Sec`, `Fastest_Lap_Time_Sec`, `Avg_Lap_Time_Sec`, `Lap_Time_Consistency_Sec`, `Top_Speed_KPH`, `Overtakes`, `Pit_Strategy`, `Lap_Pace_Group`, `Speed_Category` | `Pit_Strategy`, `Lap_Pace_Group`, & `Speed_Category` engineered via `Derive` Nodes; all set as `Input` |
+| **Track & Weather Conditions** | `Track_Temp_C`, `Air_Temp_C`, `Rain_Flag`, `Safety_Car_Laps`, `Weather_Condition` | `Weather_Condition` (`Rainy` vs. `Dry`) derived from `Rain_Flag`; all set as `Input` |
+| **Validation & Outcome Target** | `Partition` (`70%` Train / `30%` Test), `Finish_Category` (`Finished_No_Points`: `9,182`, `Points`: `6,246`, `Podium`: `2,765`, `Did_Not_Finish`: `2,241`; `9,566` `Data_Known = No` excluded) | `Partition` (`Partition`) & `Finish_Category` assigned as Classification **`Target`** (`Nominal`) |
