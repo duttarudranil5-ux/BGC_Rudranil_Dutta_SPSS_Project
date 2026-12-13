@@ -173,4 +173,26 @@ flowchart LR
 
 ---
 
+## 🛠️ Step-by-Step Workflow Summary
+
+<details>
+<summary><b>⚙️ Click to view exact SPSS Modeler Node Configurations</b></summary>
+<br/>
+
+1. **Source Import & Merge (`Var. File` & `Append` Nodes):** Connected `F1_Data_19000_Mixed_9566_Unknown.csv` (`19,000` records) and `F1_Data_11000_Mixed_9566_Unknown.csv` (`11,000` records) with *Read field names from file* enabled, and merged them via `Append` into `30,000` total records.
+2. **Verification Filter (`Select` Node):** Applied *Include* condition `Data_Known = 'Yes'` to remove `9,566` unverified records, leaving `20,434` clean records.
+3. **Initial Role Assignment & EDA (`Type` & `Statistics` Nodes):** Set `Finish_Category` as `Target`; excluded `Race_ID`, `Data_Known`, `Laps_Completed`, `Points`, `Finish_Position`, and `Finish_Status` (`None`) to prevent data leakage; kept `22` predictors as `Input`; and ran `Statistics` plus Distribution audits on `Finish_Category`, `Driver`, `Team`, and `Circuit`.
+4. **Feature Engineering (`Derive` Nodes):** Created `6` categorical features sequentially from verified inputs:
+   - `Grid_Group`: `Grid_Position <= 5` $\rightarrow$ `"Front Grid"`, `<= 10` $\rightarrow$ `"Midfield"`, else `"Back Grid"`.
+   - `Qualifying_Group`: `Qualifying_Position <= 5` $\rightarrow$ `"Top Qualifier"`, else `"Other Qualifier"`.
+   - `Pit_Strategy`: `Pit_Stop_Count = 1` $\rightarrow$ `"One Stop"`, `= 2` $\rightarrow$ `"Two Stops"`, else `"Multiple Stops"`.
+   - `Lap_Pace_Group`: `Avg_Lap_Time_Sec < 90` $\rightarrow$ `"Fast Pace"`, `<= 110` $\rightarrow$ `"Moderate Pace"`, else `"Slow Pace"`.
+   - `Speed_Category`: `Top_Speed_KPH < 300` $\rightarrow$ `"Low Speed"`, `<= 320` $\rightarrow$ `"Medium Speed"`, else `"High Speed"`.
+   - `Weather_Condition`: `Rain_Flag = 'Yes'` $\rightarrow$ `"Rainy"`, else `"Dry"`.
+5. **Data Partitioning (`Type` & `Partition` Nodes):** Locked in all `28` `Input` fields (including the `6` derived features) via a second `Type` node and split the dataset into `70%` Training and `30%` Testing partitions.
+6. **Model Execution, Evaluation & Export (`CHAID`, `C5.0`, `Neural Net`, `Analysis`, `Filter` & `Excel` Nodes):** Trained **CHAID**, **C5.0**, and **Neural Net** classifiers, chained their generated nuggets sequentially into **Analysis** (with *Coincidence matrices* enabled) to compare predictive accuracy, and exported the filtered dataset to `F1_excel_output.xlsx`.
+
+</details>
+
+---
 
