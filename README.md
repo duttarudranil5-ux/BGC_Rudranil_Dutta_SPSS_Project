@@ -182,6 +182,7 @@ flowchart LR
 
 ---
 
+<a id="workflow-summary"></a>
 ## 🛠️ Step-by-Step Workflow Summary
 
 <details>
@@ -205,6 +206,7 @@ flowchart LR
 
 ---
 
+<a id="top-predictors-performance"></a>
 ##  🏎️ Top Predictors & Importance
 
 ### 🏆 C5.0 Feature Importance Ranking
@@ -239,6 +241,7 @@ Track_Temp_C              ███████░░░░░░░░░░░
 
 ---
 
+<a id="repository-structure"></a>
 ## 📁 Repository Structure
 
 ```text
@@ -265,6 +268,7 @@ Track_Temp_C              ███████░░░░░░░░░░░
 
 <div align="center">
 
+<a id="about-the-author"></a>
 ## 👤 About the Author
 
 **Name:** Rudranil Dutta<br/>
