@@ -36,7 +36,6 @@
 | Target Variable | Finish_Category | Predicted race outcome category |
 | Data Preparation | IBM SPSS Modeler | Data selection, type setting and feature engineering |
 
-```
 
 
 ## 📌 Overview
