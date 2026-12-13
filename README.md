@@ -12,15 +12,17 @@
 
 <br/>
 
-[📌 Overview](#-overview) •
-[🎯 Problem Statement](#-problem-statement) •
-[🗺️ Pipeline Architecture](#-end-to-end-pipeline-architecture) •
-[📂 Dataset Architecture](#-dataset-architecture) •
-[🖥️ SPSS Streams](#-ibm-spss-modeler-streams) •
-[🛠️ Workflow Summary](#-step-by-step-workflow-summary) •
-[🏎️ Top Predictors & Performance](#-top-predictors--importance) •
-[📁 Structure](#-repository-structure) •
-[👤 Author](#-about-the-author)
+<div align="center">
+
+[📌 Overview](#overview) •
+[🎯 Problem Statement](#problem-statement) •
+[🗺️ Pipeline Architecture](#pipeline-architecture) •
+[📁 Dataset Architecture](#dataset-architecture) •
+[💻 SPSS Streams](#spss-streams) •
+[🛠️ Workflow Summary](#workflow-summary) •
+[📊 Top Predictors & Performance](#top-predictors-performance) •
+[📂 Structure](#repository-structure) •
+[👤 Author](#about-the-author)
 
 </div>
 
