@@ -47,10 +47,16 @@ The project follows a complete data-mining workflow, starting with dataset prepa
 
 ## 🎯 Problem Statement
 
-The main problem addressed in this project is to understand how different race-related factors influence a driver's final performance and to predict the race outcome category using historical race information.
+### Summary
 
-The project also aims to identify the most influential predictors and compare different classification techniques to understand their predictive performance.
+Formula 1 race performance depends on several factors, including grid and qualifying positions, tyre selection, pit-stop strategy, lap-time consistency, top speed, weather conditions, and safety-car activity. Analysing these factors together can help identify important performance patterns and understand their relationship with race outcomes.
 
+This project uses IBM SPSS Modeler to analyse a simulated Formula 1 dataset and predict race-finish categories. Data preparation, feature engineering, and classification techniques such as CHAID and C5.0 are used. The Analysis node compares actual and predicted results to evaluate model performance.
+
+The project demonstrates how predictive analytics can support the study of F1 race performance and strategy.
+
+📄 **Read the Full Problem Statement:**  
+[View F1 Problem Statement (PDF)](F1_Problem_Statement.pdf)
 ## 🎯 Project Aim and Objectives
 
 The primary aim is to develop a predictive analytics workflow in IBM SPSS Modeler for Formula 1 race performance and strategy analysis.
