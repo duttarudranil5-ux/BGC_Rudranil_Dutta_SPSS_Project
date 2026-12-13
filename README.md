@@ -147,3 +147,28 @@ flowchart LR
 | **Telemetry, Pace & Strategy** | `Pit_Stop_Count`, `Avg_Pit_Stop_Duration_Sec`, `Fastest_Lap_Time_Sec`, `Avg_Lap_Time_Sec`, `Lap_Time_Consistency_Sec`, `Top_Speed_KPH`, `Overtakes`, `Pit_Strategy`, `Lap_Pace_Group`, `Speed_Category` | `Pit_Strategy`, `Lap_Pace_Group`, & `Speed_Category` engineered via `Derive` Nodes; all set as `Input` |
 | **Track & Weather Conditions** | `Track_Temp_C`, `Air_Temp_C`, `Rain_Flag`, `Safety_Car_Laps`, `Weather_Condition` | `Weather_Condition` (`Rainy` vs. `Dry`) derived from `Rain_Flag`; all set as `Input` |
 | **Validation & Outcome Target** | `Partition` (`70%` Train / `30%` Test), `Finish_Category` (`Finished_No_Points`: `9,182`, `Points`: `6,246`, `Podium`: `2,765`, `Did_Not_Finish`: `2,241`; `9,566` `Data_Known = No` excluded) | `Partition` (`Partition`) & `Finish_Category` assigned as Classification **`Target`** (`Nominal`) |
+```
+
+---
+
+## 🖥️ IBM SPSS Modeler Streams
+
+### 1️⃣ Part 1: Ingestion, EDA & Feature Engineering Pipeline
+<div align="center">
+  <img src="asset/1.png" alt="F1 Ingestion, EDA, and Feature Engineering Stream" width="95%"/>
+</div>
+
+- **ETL & Exploration Chain:** `Var. File` (`F1_Data_19000_Mixed_9566_Unknown.csv` & `F1_Data_11000_Mixed_9566_Unknown.csv`) $\rightarrow$ `Append` (`30,000` records) $\rightarrow$ `Select` (`Data_Known = 'Yes'`, retaining `20,434` records) $\rightarrow$ `Type` & `Statistics` / Distribution Audits (`Finish_Category`, `Driver`, `Team`, `Circuit`).
+- **Sequential Feature Engineering:** Passes verified records through 6 chained `Derive` nodes (`Grid_Group` $\rightarrow$ `Qualifying_Group` $\rightarrow$ `Pit_Strategy` $\rightarrow$ `Lap_Pace_Group` $\rightarrow$ `Speed_Category` $\rightarrow$ `Weather_Condition`), with intermediate `Table` nodes validating each engineered feature.
+
+---
+
+### 2️⃣ Part 2: Multi-Model Classification & Export Stream
+<div align="center">
+  <img src="asset/2.png" alt="F1 Partition, Multi-Model Benchmarking, and Excel Export Stream" width="95%"/>
+</div>
+
+- **Tri-Model Benchmarking:** A second `Type` node locks in the 6 newly derived inputs before a `Partition` node (`70%` Training / `30%` Testing) feeds **CHAID**, **C5.0**, and **Neural Net** nodes. Their generated golden model nuggets are chained in sequence (`CHAID` $\rightarrow$ `C5.0` $\rightarrow$ `Neural Net`) into an **Analysis** node to benchmark accuracy and coincidence matrices across `$R-Finish_Category`, `$C-Finish_Category`, and `$N-Finish_Category`.
+- **Clean Dataset Export:** A parallel branch routes the partitioned, feature-engineered dataset directly from `Partition` $\rightarrow$ `Filter` (selecting final output columns) $\rightarrow$ `Excel` (`F1_excel_output.xlsx`).
+
+---
