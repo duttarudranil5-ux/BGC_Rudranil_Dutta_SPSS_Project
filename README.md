@@ -194,7 +194,7 @@ flowchart LR
 
 ---
 
-## 🏎️ Top Race Outcome Predictors
+## Top Race Outcome Predictors
 
 ### 🏆 C5.0 Feature Importance Ranking
 ```text
