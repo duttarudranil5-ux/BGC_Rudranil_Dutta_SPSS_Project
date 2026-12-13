@@ -12,7 +12,6 @@
 
 <br/>
 
-<div align="center">
 
 [📌 Overview](#overview) •
 [🎯 Problem Statement](#problem-statement) •
