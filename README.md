@@ -209,3 +209,14 @@ Track_Temp_C              ███████░░░░░░░░░░░
 
 
 ```
+
+---
+
+## 🔍 Core Findings
+
+- **Top Outcome Drivers:** `Driver` (~23.8%) and `Grand_Prix` (~19.1%) are the primary predictors of `Finish_Category` in the C5.0 model, followed by `Season` (~7.8%), `Avg_Pit_Stop_Duration_Sec` (~6.1%), `Grid_Position` (~5.3%), and `Track_Temp_C` (~5.0%).
+- **C5.0 Outperforms Competing Classifiers:** The **C5.0 Decision Tree** (`$C-Finish_Category`) achieves **77.85%** training accuracy (`11,139 / 14,308`) and **77.54%** testing accuracy (`4,750 / 6,126`), substantially outperforming **Neural Net** (`44.99%` test accuracy) and **CHAID** (`44.17%` test accuracy).
+- **High Consensus Reliability:** When **CHAID**, **C5.0**, and **Neural Net** agree on a test prediction (`50.93%` of test cases, or `3,120 / 6,126` records), overall accuracy reaches **76.31%** (`2,381` correct).
+- **Data Filtering & Export Readiness:** Filtering `30,000` merged records down to `20,434` verified (`Data_Known = 'Yes'`) cases, deriving `6` engineered features, and exporting the processed dataset to `F1_excel_output.xlsx` establishes a clean, reproducible classification pipeline.
+
+---
