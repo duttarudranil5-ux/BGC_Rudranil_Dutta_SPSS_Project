@@ -35,6 +35,7 @@
 | Target Variable | Finish_Category | Predicted race outcome category |
 | Data Preparation | IBM SPSS Modeler | Data selection, type setting and feature engineering |
 
+```
 ---
 
 ## 📌 Overview
@@ -44,6 +45,10 @@ Formula 1 is a highly competitive motorsport where race performance depends on s
 This project uses IBM SPSS Modeler to analyse these factors and develop predictive classification models for understanding Formula 1 race outcomes.
 
 The project follows a complete data-mining workflow, starting with dataset preparation and field selection, followed by feature engineering, model development, comparison and final output export.
+
+```
+
+---
 
 ## 🎯 Problem Statement
 
