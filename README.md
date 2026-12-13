@@ -149,7 +149,6 @@ flowchart LR
 | **Validation & Outcome Target** | `Partition` (`70%` Train / `30%` Test), `Finish_Category` (`Finished_No_Points`: `9,182`, `Points`: `6,246`, `Podium`: `2,765`, `Did_Not_Finish`: `2,241`; `9,566` `Data_Known = No` excluded) | `Partition` (`Partition`) & `Finish_Category` assigned as Classification **`Target`** (`Nominal`) |
 ```
 
----
 ## 🖥️ IBM SPSS Modeler Streams
 
 ### 1️⃣ Part 1: Ingestion, EDA & Feature Engineering Pipeline
