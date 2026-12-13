@@ -15,7 +15,7 @@
 [📌 Overview](#-overview) •
 [🎯 Problem Statement](#-problem-statement) •
 [🛠️ Workflow Summary](#-step-by-step-workflow-summary) •
-[🏎️ Results](#-top-predictor--importance) •
+[🏎️ Results](#-top-predictors--importance) •
 [📁 Project Structure](#-repository-structure) •
 [👤 Author](#-about-the-author)
 
