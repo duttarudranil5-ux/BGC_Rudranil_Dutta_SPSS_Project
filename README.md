@@ -82,6 +82,8 @@ Objectives:
 
  ---
 
+
+<a id="pipeline-architecture"></a>
 ## 🗺️ End-to-End Pipeline Architecture
 
 ```mermaid
