@@ -15,7 +15,7 @@
 [📌 Overview](#-overview) •
 [🎯 Problem Statement](#-problem-statement) •
 [🛠️ Workflow Summary](#-step-by-step-workflow-summary) •
-[🏎️ Results](#-Top-Race-Outcome-Predictors) •
+[🏎️ Results](#-top-race-outcome-predictors) •
 [📁 Project Structure](#-repository-structure) •
 [👤 Author](#-about-the-author)
 
@@ -194,7 +194,7 @@ flowchart LR
 
 ---
 
-## Top Race Outcome Predictors
+##  🏎️ Top Race Outcome Predictors
 
 ### 🏆 C5.0 Feature Importance Ranking
 ```text
