@@ -207,5 +207,5 @@ Avg_Pit_Stop_Duration_Sec █████████░░░░░░░░░
 Grid_Position             ████████░░░░░░░░░░░░░░░░░░░░░░░░░░   ~5.3%  (Starting Track Position Advantage)
 Track_Temp_C              ███████░░░░░░░░░░░░░░░░░░░░░░░░░░░   ~5.0%  (Surface Grip & Thermal Degradation)
 
----
 
+```
