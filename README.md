@@ -15,7 +15,7 @@
 [📌 Overview](#-overview) •
 [🎯 Problem Statement](#-problem-statement) •
 [🛠️ Workflow Summary](#-step-by-step-workflow-summary) •
-[🏎️ Results](#-results) •
+[🏎️ Results](#-top-predictor--importance) •
 [📁 Project Structure](#-repository-structure) •
 [👤 Author](#-about-the-author)
 
@@ -194,7 +194,7 @@ flowchart LR
 
 ---
 
-##  🏎️ Results
+##  🏎️ Top Predictors & Importance
 
 ### 🏆 C5.0 Feature Importance Ranking
 ```text
