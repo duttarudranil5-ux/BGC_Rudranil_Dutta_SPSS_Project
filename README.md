@@ -220,3 +220,16 @@ Track_Temp_C              ███████░░░░░░░░░░░
 - **Data Filtering & Export Readiness:** Filtering `30,000` merged records down to `20,434` verified (`Data_Known = 'Yes'`) cases, deriving `6` engineered features, and exporting the processed dataset to `F1_excel_output.xlsx` establishes a clean, reproducible classification pipeline.
 
 ---
+
+---
+
+## 🚀 Future Work
+
+- **Hyperparameter & Model Tuning:** Tune **CHAID** and **Neural Net** configurations—such as tree depth, minimum child node sizes, and hidden layer architecture or learning rates—to narrow the accuracy gap against **C5.0** (`77.54%` test accuracy).
+- **Additional Engineered & Interaction Features:** Expand beyond the current `6` derived features (`Grid_Group`, `Qualifying_Group`, `Pit_Strategy`, `Lap_Pace_Group`, `Speed_Category`, and `Weather_Condition`) by testing compound race variables such as pit-stop efficiency per stint, qualifying-to-grid delta, and temperature-weather interactions.
+- **Class-Level Error & Coincidence Analysis:** Inspect per-category precision, recall, and coincidence matrices across `Finished_No_Points`, `Points`, `Podium`, and `Did_Not_Finish` to identify which finishing outcomes are most frequently misclassified.
+- **External & Real-World Data Validation:** Validate the SPSS Modeler pipeline on real historical Formula 1 race telemetry and unverified (`Data_Known = No`) records to test generalization outside the synthetic dataset.
+- **Downstream Reporting & Visualization:** Build interactive dashboards or automated summary reports on top of `F1_excel_output.xlsx` to track model predictions and race strategy patterns across seasons and circuits.
+
+---
+
