@@ -71,3 +71,58 @@ Objectives:
 - Export selected project results to Excel.
 
  designed for academic practice and predictive modelling, not an official historical Formula 1 results database.
+
+## 🗺️ End-to-End Pipeline Architecture
+
+```mermaid
+flowchart LR
+    subgraph Ingestion ["1. Data Ingestion & Prep"]
+        direction TB
+        A1[("🏎️ F1 Dataset 1\n(19,000 Rows)")] --> B["🔗 Append Node\nCombine Datasets\n(30,000 Rows)"]
+        A2[("🏎️ F1 Dataset 2\n(11,000 Rows)")] --> B
+        B --> C{"🔍 Select Node\nData_Known = 'Yes'"}
+        C --> D["⚙️ Type Node\nSet Field Types & Target"]
+        D --> E["📈 Statistics Node\nData Exploration"]
+    end
+
+    subgraph Engineering ["2. Feature Engineering (Derive Nodes)"]
+        direction TB
+        F1["Grid_Group"] --> F2["Qualifying_Group"]
+        F2 --> F3["Pit_Strategy"]
+        F3 --> F4["Lap_Pace_Group"]
+        F4 --> F5["Speed_Category"]
+        F5 --> F6["Weather_Condition"]
+    end
+
+    subgraph Modeling ["3. Modeling & Evaluation"]
+        direction TB
+        G["✂️ Partition Node\n70% Train | 30% Test"] --> H1["🌳 CHAID Model\nDecision Tree"]
+        G --> H2["🌲 C5.0 Model\nDecision Tree"]
+        G --> H3["🧠 Neural Net\nMLP Classifier"]
+
+        H1 --> I1(["💎 CHAID Nugget"])
+        H2 --> I2(["💎 C5.0 Nugget"])
+        H3 --> I3(["💎 Neural Net Nugget"])
+
+        I1 --> I2
+        I2 --> I3
+    end
+
+    subgraph Output ["4. Evaluation & Export"]
+        direction TB
+        J["📊 Analysis Node\nAccuracy & Comparison"] --> K["🧹 Filter Node\nSelect Output Columns"]
+        K --> L[("📁 Excel Export\nFinal Project Output")]
+    end
+
+    E --> F1
+    F6 --> G
+    I3 --> J
+
+    style A1 fill:#0B192C,stroke:#1E88E5,color:#FFFFFF
+    style A2 fill:#0B192C,stroke:#1E88E5,color:#FFFFFF
+    style C fill:#1E3E62,stroke:#4FC3F7,color:#FFFFFF
+    style I1 fill:#F5B041,stroke:#9C640C,color:#000000
+    style I2 fill:#F5B041,stroke:#9C640C,color:#000000
+    style I3 fill:#F5B041,stroke:#9C640C,color:#000000
+    style J fill:#1B5E20,stroke:#66BB6A,color:#FFFFFF
+    style L fill:#0B192C,stroke:#1E88E5,color:#FFFFFF
