@@ -14,12 +14,13 @@
 
 [📌 Overview](#-overview) •
 [🎯 Problem Statement](#-problem-statement) •
-[🛠️ Project Workflow](#-project-workflow) •
-[📊 Results](#-results-and-analysis) •
-[📁 Project Structure](#-project-structure) •
-[👨‍🎓 Author](#-author)
+[🛠️ Workflow Summary](#-step-by-step-workflow-summary) •
+[🏎️ Results](#-top-race-outcome-predictors) •
+[📁 Project Structure](#-repository-structure) •
+[👤 Author](#-about-the-author)
 
 </div>
+
 
 ---
 
