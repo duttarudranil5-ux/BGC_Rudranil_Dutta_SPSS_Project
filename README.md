@@ -8,10 +8,7 @@
 
 <br/>
 
-![IBM SPSS Modeler](https://img.shields.io/badge/IBM-SPSS%20Modeler-blue?style=for-the-badge&logo=ibm&logoColor=white)
-![Classification](https://img.shields.io/badge/Analytics-Classification-green?style=for-the-badge)
-![Models](https://img.shields.io/badge/Models-CHAID%20%7C%20C5.0%20%7C%20Neural%20Network-orange?style=for-the-badge)
-![Dataset](https://img.shields.io/badge/Dataset-Simulated%20F1-red?style=for-the-badge)
+
 
 <br/>
 
