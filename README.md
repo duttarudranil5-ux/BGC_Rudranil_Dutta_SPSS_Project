@@ -48,7 +48,6 @@ The project follows a complete data-mining workflow, starting with dataset prepa
 
 ```
 
----
 
 ## 🎯 Problem Statement
 
